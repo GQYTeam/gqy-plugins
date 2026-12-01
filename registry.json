@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T08:29:15Z",
+  "updated_at": "2026-12-01T02:13:40Z",
   "plugins": [
     {
       "id": "emote-pack-default",
@@ -20,7 +20,7 @@
         {
           "version": "1.2.0",
           "channel": "stable",
-          "published_at": "2026-11-30T08:29:15Z",
+          "published_at": "2026-12-01T02:13:40Z",
           "mode": "resident",
           "protocol": "gqy-jsonrpc-v1",
           "actions": [
